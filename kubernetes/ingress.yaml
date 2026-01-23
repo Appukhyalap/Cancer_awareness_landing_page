@@ -1,0 +1,17 @@
+kind: Ingress
+apiVersion: networking.k8s.io/v1
+metadata:
+  name: react-app-ingress
+  #annotation:
+spec:
+  rules:
+  - host: cancer-awareness
+    http:
+      paths: 
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: react-app-service
+            port: 
+              number: 80
