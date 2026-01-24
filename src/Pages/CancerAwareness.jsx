@@ -38,7 +38,7 @@ const CancerAwareness = () => {
             Cancer Awareness & Support
           </h1>
           <span className="text-base text-gray-400 font-medium">
-            Hope • Strength • Community
+            Build • Strength • Community
           </span>
         </header>
 
