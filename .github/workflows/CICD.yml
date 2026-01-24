@@ -81,7 +81,7 @@ jobs:
 
     env:
       REGISTRY: ghcr.io
-      IMAGE_NAME: appukhyalap/git-action
+      IMAGE_NAME: ${{ github.repository }}
 
     outputs:
       image_tag: ${{ steps.set_output.outputs.image_tag }}
@@ -166,7 +166,7 @@ jobs:
         env:
           IMAGE_TAG: ${{ needs.docker.outputs.image_tag }}
           REGISTRY: ghcr.io
-          IMAGE_NAME: appukhyalap/git-action
+          IMAGE_NAME: ${{ github.repository }}
         run: |
           NEW_IMAGE="${REGISTRY}/${IMAGE_NAME}:${IMAGE_TAG}"
           sed -i "s|^\(\s*image:\s*\).*|\1${NEW_IMAGE}|g" kubernetes/deployment.yml
