@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: react-app
-        image: ghcr.io/appukhyalap/git-action:sha-807321d
+        image: ghcr.io/appukhyalap/git-action:sha-5fc6e52375984e71d955ac9ed15fb52464fc3466
         ports:
         - containerPort: 80
         resources:
