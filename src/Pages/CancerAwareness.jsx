@@ -16,7 +16,7 @@ const CancerAwareness = () => {
         setQuote(
           "Stay strong. You are braver than you feel and stronger than you know...!"
         );
-        setAuthor("");
+        setAuthor("AppuKhyalap");
       }
     };
 
@@ -38,7 +38,7 @@ const CancerAwareness = () => {
             Cancer Awareness & Support
           </h1>
           <span className="text-base text-gray-400 font-medium">
-            Build • Strength • Community
+            Hope • Strength • Community
           </span>
         </header>
 
