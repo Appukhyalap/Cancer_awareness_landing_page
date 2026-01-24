@@ -14,7 +14,7 @@ const CancerAwareness = () => {
       } catch (err) {
         console.error("Failed to load quote:", err);
         setQuote(
-          "Stay strong. You are braver than you feel and stronger than you know."
+          "Stay strong. You are braver than you feel and stronger than you know...!"
         );
         setAuthor("");
       }
