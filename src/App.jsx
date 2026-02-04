@@ -6,7 +6,7 @@ const App = () => {
     <div>
       {/* Simple nav – optional, but nice */}
       <nav className="nav">
-        <Link to="/cancer-awareness">Cancer Awareness</Link>
+        <Link to="/cancer-awareness">Cancer Awareness !</Link>
       </nav>
 
       <Routes>
